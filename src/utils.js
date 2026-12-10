@@ -1,5 +1,5 @@
 export const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN')
-export const API = 'https://dummyjson.com' // used to simulate form submissions (POST)
+export const API = import.meta.env.VITE_API_URL || 'https://dummyjson.com' // used to simulate form submissions (POST)
 
 export const CATS = [
   { slug: 'all', label: 'All' },
