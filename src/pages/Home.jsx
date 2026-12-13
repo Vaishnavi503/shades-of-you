@@ -19,9 +19,9 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <video className="hero-video" autoPlay muted loop playsInline preload="auto" poster="/images/background.jpeg">
-            <source src="/video.mp4" type="video/mp4" />
-        </video>
+        <video className="hero-video" autoPlay muted loop playsInline preload="auto" poster="/images/about.jpeg">
+         <source src="/images/video.mp4" type="video/mp4" />
+          </video>
         <div className="hero-overlay" />
         <div className="hero-content">
           <p className="eyebrow light">Clean skincare, every shade</p>
